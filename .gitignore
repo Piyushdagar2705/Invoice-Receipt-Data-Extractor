@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+bin/
+lib/
+include/
+pypy/
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+
+# Project Specific
+outputs/
+data/invoices/sample_invoice.png
+data/receipts/sample_receipt.png
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
